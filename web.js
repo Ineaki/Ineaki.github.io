@@ -1,4 +1,4 @@
-// Vacío = apagado. Cómo activarlos: marketing/09-medir-y-enlazar/README.md (repo gatetes).
+// Vacío = apagado. Cómo activarlos: marketing/06-medicion/README.md (repo gatetes).
 const UMAMI_ID = '';        // identificador público del sitio en Umami
 const LISTA_URL = '';       // enlace público del formulario de Brevo con doble confirmación
 
