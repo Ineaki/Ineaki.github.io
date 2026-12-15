@@ -1,0 +1,71 @@
+/* Letra: Segoe UI Variable, la de Windows 11. Sin fuentes externas: no se envía la IP a nadie. */
+:root{--tinta:#1d2145;--suave:#4c5178;--cielo:#7fa9e3;--duna:#e2c9dd;--barra:#ece7f1;--papel:#f7f6fc;--alto-barra:60px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-bottom:var(--alto-barra)}
+body{margin:0;padding-bottom:var(--alto-barra);font:1.0625rem/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--papel)}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;line-height:1.08;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.5rem,5.6vw,4.75rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.4vw,2.75rem);font-weight:650}
+h3{font-size:1.25rem;font-weight:650;letter-spacing:-.01em}
+p{margin:.6rem 0 0;max-width:62ch}
+a{color:inherit;text-underline-offset:.2em}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+.ancho{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+.escritorio{background:url(img/fondo.svg) center bottom/cover;min-height:calc(100svh - var(--alto-barra));display:flex;flex-direction:column}
+.idioma{display:flex;justify-content:flex-end;padding-top:1rem}
+.portada{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-block:1.5rem 9rem}
+.portada p{font-size:1.2rem;max-width:34em}
+.acciones{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.3rem;border:0;border-radius:8px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;background:var(--tinta);color:#fff}
+.boton:hover{background:#343a70}
+.boton.claro{background:#ffffffb8;color:var(--tinta)}
+.boton.claro:hover{background:#fff}
+.portada .precio{font-size:1rem}
+
+.ventana{margin:0;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px #2a2f6b47}
+.ventana .titulo{padding:.55rem .9rem;font-size:.9rem;background:#eef0fa}
+.compartida{aspect-ratio:16/10;background:url(img/fondo.svg) center bottom/cover;display:flex;align-items:flex-end}
+.compartida i{flex:1;height:10%;background:linear-gradient(var(--tinta) 0 0) 4% 50%/3.2% 50% no-repeat,linear-gradient(var(--tinta) 0 0) 96% 50%/15% 56% no-repeat,var(--barra)}
+.ventana figcaption{padding:.8rem .9rem 1rem;line-height:1.45}
+
+.tramo{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.dos{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.dia>div+div{margin-top:1.9rem}
+.dia p{color:var(--suave)}
+video{width:100%;height:auto;border-radius:10px;margin-top:1.8rem}
+.pelajes{background:linear-gradient(#cfdcf6,#e2c9dd)}
+.fila{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem;list-style:none;margin:2.5rem 0 0;padding:0}
+.fila img{width:100%;max-width:132px;margin-inline:auto}
+.fila li{text-align:center;line-height:1.3}
+.fila span{display:block;border-top:8px solid var(--barra);padding-top:.7rem;font-weight:600}
+.fila small{font-size:.875rem;color:var(--suave)}
+details{border-bottom:1px solid #cfd0e6}
+summary{cursor:pointer;padding:1rem 0;font-weight:600}
+details p{margin:0 0 1.2rem;color:var(--suave)}
+.enviar{background:var(--tinta);color:#fff}
+.enviar :focus-visible{outline-color:#fff}
+.enviar .boton{background:#fff;color:var(--tinta)}
+.enviar .boton:hover{background:var(--duna)}
+footer{padding-block:2rem 8rem;background:var(--tinta);color:#d5d7ee;font-size:.95rem}
+footer .ancho{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;border-top:1px solid #4a5090;padding-top:1.6rem}
+.texto{padding-block:2.5rem 5rem}
+.texto h1{font-size:2.6rem}.texto h2{font-size:1.4rem;margin-top:2.2rem}
+.texto hr{margin:4rem 0;border:0;border-top:1px solid #cfd0e6}
+
+.barra{position:fixed;inset:auto 0 0;height:var(--alto-barra);background:#ece7f1ed;backdrop-filter:blur(18px);display:flex;align-items:center;gap:.6rem;padding-inline:max(1rem,(100% - 1120px)/2);z-index:2}
+.barra b{display:flex;align-items:center;gap:.5rem;margin-right:auto}
+.barra .boton{min-height:44px;padding:.4rem 1rem;font-size:1rem}
+#gato{position:fixed;left:0;bottom:calc(var(--alto-barra) - 2px);width:128px;height:84px;padding:0;border:0;cursor:pointer;background:url(img/gato.webp) 0 0/1536px 336px no-repeat;z-index:3}
+#amor{position:fixed;bottom:calc(var(--alto-barra) + 88px);font-size:1.6rem;z-index:3;pointer-events:none}
+
+@media(max-width:800px){
+.portada,.dos{grid-template-columns:1fr}
+.portada{padding-top:1rem}
+.ventana{margin-top:11rem}
+.fila{grid-template-columns:repeat(auto-fit,minmax(92px,1fr));row-gap:1.6rem}
+.barra b span{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

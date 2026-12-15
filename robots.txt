@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ineaki.github.io/sitemap.xml
